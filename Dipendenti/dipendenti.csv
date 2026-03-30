@@ -1,0 +1,12 @@
+id,nome,cognome,ruolo,dipartimento,stipendio,dataAssunzione
+1,Mario,Rossi,Sviluppatore,IT,45000.00,2020-01-15
+2,Anna,Bianchi,Project Manager,IT,60000.00,2018-03-22
+3,Giuseppe,Verdi,Contabile,Finanza,48000.00,2019-07-10
+4,Charlie,Kirk, Sviluppatore,Finanza,67000.00,2019-07-10
+5,Joe,Bastianich,Project Manager,Finanza,55000.00,2019-07-10
+6,Davide,Astori,Contabile,IT,43000.00,2019-07-10
+7,Paolo,Ruffini,Sviluppatore,Finanza,46000.00,2019-07-10
+8,Lebron,James,Contabile,IT,80000.00,2019-07-10
+9,Roberta,Bruzzone,Project Manager,Finanza,80000.00,2019-07-10
+10,Flavio,Briatore,Contabile,Finanza,43000.00,2019-07-10
+11,Antonino,Cannavacciulo,Sviluppatore,IT,65000.00,2019-07-10
